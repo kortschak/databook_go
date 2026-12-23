@@ -28,10 +28,11 @@ func main() {
 	t := floats.Span(make([]float64, int(1/dt)), 0, 1-dt)
 	f := make([]float64, len(t))
 	fClean := make([]float64, len(t))
+	rnd := rand.New(rand.NewSource(1))
 	for i, v := range t {
 		v = math.Sin(2*math.Pi*50*v) + math.Sin(2*math.Pi*120*v) // Sum of 2 frequencies
 		fClean[i] = v
-		f[i] = v + 2.5*rand.NormFloat64()
+		f[i] = v + 2.5*rnd.NormFloat64()
 	}
 
 	// Compute the Fast Fourier Transform (FFT)

@@ -32,8 +32,9 @@ func main() {
 	var b mat.VecDense
 	b.ScaleVec(x, a)
 
+	rnd := rand.New(rand.NewSource(1))
 	for i := 0; i < a.Len(); i++ {
-		b.SetVec(i, b.AtVec(i)+rand.NormFloat64())
+		b.SetVec(i, b.AtVec(i)+rnd.NormFloat64())
 	}
 
 	var svd mat.SVD
@@ -98,7 +99,7 @@ func main() {
 	p1.Draw(draw.New(c1))
 	show.PNG(c1.Image(), "", "")
 ```
-> ![](CH01_SEC04_1_Linear_92.png)
+> ![](CH01_SEC04_1_Linear_93.png)
 ```
 
 ```
