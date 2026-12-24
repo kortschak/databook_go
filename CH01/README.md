@@ -1,6 +1,16 @@
 # CH01
 
 - [CH01_SEC02](CH01_SEC02.md)
+- [CH01_SEC03_Rotation](CH01_SEC03_Rotation.md)
 - [CH01_SEC04_1_Linear](CH01_SEC04_1_Linear.md)
 - [CH01_SEC04_2_Cement](CH01_SEC04_2_Cement.md)
 - [CH01_SEC04_3_Housing](CH01_SEC04_3_Housing.md)
+- [CH01_SEC05_1_PCAGaussian](CH01_SEC05_1_PCAGaussian.md)
+- [CH01_SEC05_2_OvarianCancer](CH01_SEC05_2_OvarianCancer.md)
+- [CH01_SEC06_1](CH01_SEC06_1.md)
+- [CH01_SEC06_2_3_4](CH01_SEC06_2_3_4.md)
+- [CH01_SEC07_1](CH01_SEC07_1.md)
+- [CH01_SEC07_2](CH01_SEC07_2.md)
+- [CH01_SEC07_3](CH01_SEC07_3.md)
+- [CH01_SEC08_RSVD](CH01_SEC08_RSVD.md)
+- [CH01_SEC09_Tensor](CH01_SEC09_Tensor.md)
