@@ -3,7 +3,7 @@ module github.com/kortschak/databook_gonum
 go 1.27.0
 
 require (
-	github.com/kortschak/gd v0.0.0-20210510004633-80d7cf0f8ca5
+	github.com/kortschak/gd v0.0.0-20261230200853-a35e44acedcb
 	golang.org/x/image v0.39.0
 	gonum.org/v1/gonum v0.18.0
 	gonum.org/v1/plot v0.17.0
